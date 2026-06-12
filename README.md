@@ -25,6 +25,7 @@ PLM-компоненти для штангових свердловинних н
 * https://github.com/vkopey/IRclassify
 * https://github.com/vkopey/ThreadMAS
 * https://github.com/vkopey/LeadScrewMAS
+* https://github.com/vkopey/PUefficiency
 
 [Концептуальна карта переваг і недоліків ШСНУ](diagram1.md)
 
